@@ -4,7 +4,7 @@ TODO: (doplnte mena do zatvoriek vedla)
 * Vykreslenie cesty (Sven)
 * Vykreslenie pripojenia od pinu k ceste + od cesty k pinu/ethernetu/...(myslim ze na nic ine to robit nemame,  resp ked je tam mqtt = machine-to-machine tak to ma ist na ethernet)
 * Uzivatelske rozhranie - graficke aj textove
-* Priprava testovacich XML suborov - nastuduj http://camel.apache.org/components.html(Sven, ..)
+* Priprava testovacich XML suborov - nastuduj http://camel.apache.org/components.html (Sven, ..)
 * Nastudovanie teorie 
 
 (Kludne sem pridavajte aj co by este trebalo spravit, od tohto miesta nizsie)
