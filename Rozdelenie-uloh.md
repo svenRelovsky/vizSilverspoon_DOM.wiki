@@ -7,4 +7,5 @@ TODO: (doplnte mena do zatvoriek vedla)
 * Priprava testovacich XML suborov - nastuduj http://camel.apache.org/components.html (Sven, ..)
 * Nastudovanie teorie 
 * Zaklad prezentacie v Docbook-u (tak aby bola jednoducho rozsiritelna pre ostatnych kedze kazdy do nej prida nieco svoje)
+
 (Kludne sem pridavajte aj co by este trebalo spravit, od tohto miesta nizsie)
