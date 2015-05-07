@@ -1,5 +1,5 @@
 TODO: (doplnte mena do zatvoriek vedla)
-* Parsovanie vstupneho XML suboru
+* Parsovanie vstupneho XML suboru (Lubo - done)
 * Vykreslovanie zakladnych dosiek(Matej)
 * Vykreslenie cesty (Sven)
 * Vykreslenie pripojenia od pinu k ceste + od cesty k pinu/ethernetu/...(myslim ze na nic ine to robit nemame,  resp ked je tam mqtt = machine-to-machine tak to ma ist na ethernet)(Marek)
