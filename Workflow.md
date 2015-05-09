@@ -2,7 +2,7 @@
 <begin>
  * (-i) cesta k vstupnému súboru
  * (-o) cesta k výstupnému súboru
- * (-d) typ dosky (možnosti: Raspberry Pi B+, Beaglebone Black, CubieBoard(ak existuje))
+ * (-r -b -c) typ dosky (možnosti: Raspberry Pi B+, Beaglebone Black, CubieBoard(ak existuje))
  * (-t) typ vystupu(.svg alebo jednoduche html)
  * (-h) help pre vypisanie prepinacov
 </begin>
