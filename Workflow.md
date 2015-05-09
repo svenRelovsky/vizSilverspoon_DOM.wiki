@@ -1,9 +1,10 @@
 1. Spustenie aplikácie v prípade nezadaných prepínačov, inak sú povolené prepínače: 
 <begin>
- * (dopln_prepinac) cesta k vstupnému súboru
- * (dopln_prepinac) cesta k výstupnému súboru
- * (dopln_prepinac) typ dosky (možnosti: Raspberry Pi B+, Beaglebone Black, CubieBoard(ak existuje))
- * (dopln_prepinac) typ vystupu(.svg alebo jednoduche html)
+ * (-i) cesta k vstupnému súboru
+ * (-o) cesta k výstupnému súboru
+ * (-d) typ dosky (možnosti: Raspberry Pi B+, Beaglebone Black, CubieBoard(ak existuje))
+ * (-t) typ vystupu(.svg alebo jednoduche html)
+ * (-h) help pre vypisanie prepinacov
 </begin>
 2. Načítanie vybranej dosky
 3. Načítanie vstupného XML
