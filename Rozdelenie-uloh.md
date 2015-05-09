@@ -9,3 +9,5 @@ TODO: (doplnte mena do zatvoriek vedla)
 * Zaklad prezentacie v Docbook-u (tak aby bola jednoducho rozsiritelna pre ostatnych kedze kazdy do nej prida nieco svoje)(Marek)
 
 (Kludne sem pridavajte aj co by este trebalo spravit, od tohto miesta nizsie)
+
+* najdenie dosky cubieboard
