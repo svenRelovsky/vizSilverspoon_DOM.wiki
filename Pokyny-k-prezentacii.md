@@ -11,3 +11,6 @@ Prezentacia:
 Dodatocne info: 
 * 10-12 minut prezentacia teda kazdy cca 3 minuty, (dokopy mame 20minut aj s casom okolo)
 * prezentacia nebude obsahovat kod ak to nieje nevyhnutne
+* zahrnut nejake zaujimave rozhodnutia alebo riesenia problemov ktore sme mali
+* nezachadzat do detailov, a nepopisovat zakladne veci
+* ZIVA UKAZKA!
