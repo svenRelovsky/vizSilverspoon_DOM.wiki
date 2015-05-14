@@ -1,5 +1,5 @@
 1. Spustenie aplikácie v prípade nezadaných prepínačov, inak sú povolené prepínače: 
-
+`
 ----------MANUAL---------
 -g for graphical GUI
 else 
@@ -11,6 +11,7 @@ One of wanted output file types:
 -f=svg or html: for output file saved as svg or html
 One of the following arguments for wanted desk type:
 -d=beaglebone or raspberry or cubieboard: for Beaglebone Black, Raspberry Pi B+, or CubieBoard 2
+`
 
 2. Načítanie vybranej dosky
 3. Načítanie vstupného XML
