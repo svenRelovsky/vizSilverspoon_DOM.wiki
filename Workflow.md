@@ -1,17 +1,19 @@
-1. Spustenie aplikácie v prípade nezadaných prepínačov, inak sú povolené prepínače: 
-<begin>
-----------MANUAL---------
+Spustenie aplikácie:
+
+* ----------MANUAL---------
 * -g for graphical GUI
-else 
+* else 
 * Arguments that have to be used :
-* -i=<path> : filepath to XML configuration file
-* -o=<path> : filepath to output file
-* -s : to show output file -optional
-One of wanted output file types:
+* -i=`<path>` : filepath to XML configuration file
+* -o=`<path>` : filepath to output file
+* -s : to show output file _**-optional**_
+* One of wanted output file types:
 * -f=svg or html: for output file saved as svg or html
-One of the following arguments for wanted desk type:
+* One of the following arguments for wanted desk type:
 * -d=beaglebone or raspberry or cubieboard: for Beaglebone Black, Raspberry Pi B+, or CubieBoard 2
-</begin>
+
+Workflow:
+
 2. Načítanie vybranej dosky
 3. Načítanie vstupného XML
 4. Parsovanie vstupného XML
