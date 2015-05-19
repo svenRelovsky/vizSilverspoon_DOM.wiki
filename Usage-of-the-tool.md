@@ -2,7 +2,7 @@
 ## Graphical user interface (GUI)
 Run application with single **-g** argument. Tool will start in following simple GUI mode.
 
-
+[[images/gui.png|alt=Application GUI]]
 
 ## Command-line interface (CLI)  
 * **-i=\<path\> (mandatory)**  
