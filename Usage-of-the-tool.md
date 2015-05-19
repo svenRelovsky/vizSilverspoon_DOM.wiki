@@ -3,8 +3,6 @@
 Run application with single **-g** argument. Tool will start in following simple GUI mode.
 
 
-[[images/gui.png|alt=GUI]]
-
 
 ## Command-line interface (CLI)  
 * **-i=\<path\> (mandatory)**  
