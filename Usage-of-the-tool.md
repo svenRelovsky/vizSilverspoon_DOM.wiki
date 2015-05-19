@@ -1,7 +1,7 @@
 # Running the application  
 ## Graphical user interface (GUI)
 Run application with single **-g** argument. Tool will start in following simple GUI mode.
-![gui](images/gui.png)
+[[images/gui.png|alt=GUI]]
 ## Command-line interface (CLI)  
 * **-i=\<path\> (mandatory)**  
 Absolute or relative path to input XML file.
