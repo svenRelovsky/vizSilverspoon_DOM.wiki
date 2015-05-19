@@ -1,6 +1,6 @@
 # Running the application  
 ## Graphical user interface (GUI)
-Run application with single **-g** argument. Tool will start in simple GUI mode.
+Run application with single **-g** argument. Tool will start in following simple GUI mode.
 
 ## Command-line interface (CLI)  
 * **-i=\<path\> (mandatory)**  
