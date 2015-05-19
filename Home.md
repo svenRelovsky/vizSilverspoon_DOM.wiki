@@ -7,4 +7,4 @@ Authors of the project are:
 *  _Sven Relovský_  
 *  _Matej Šípka_  
 
-Tool was developed for course PB138 at Faculty of Informatics, Masaryk University, Brno, Czech Republic. 
+Tool was developed for course PB138 (Spring 2015) at Faculty of Informatics, Masaryk University, Brno, Czech Republic. 
