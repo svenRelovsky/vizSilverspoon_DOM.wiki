@@ -1,24 +1,21 @@
-Spustenie aplikácie:
+## Workflow of the visualizer
 
-* ----------MANUAL---------
-* -g for graphical GUI
-* else 
-* Arguments that have to be used :
-* -i=`<path>` : filepath to XML configuration file
-* -o=`<path>` : filepath to output file
-* -s : to show output file _**-optional**_
-* One of wanted output file types:
-* -f=svg or html: for output file saved as svg or html
-* One of the following arguments for wanted desk type:
-* -d=beaglebone or raspberry or cubieboard: for Beaglebone Black, Raspberry Pi B+, or CubieBoard 2
+* **Application start**  
+User can choose between application running in command-line interface or GUI. For CLI and GUI instructions see [usage](Usage-of-the-tool)
+* **Load chosen board**  
+Board specified by user is loaded into memory. Currently implemented boards are: _Beaglebone Black_, _Rapsberry Pi B+_, _CubieBoard 2_.
+* **Load input XML file**  
+XML file chosen by user is loaded into memory. If selected file doesn't exist, is a directory or his suffix is not _.xml_, application will cause error.
+* **Parse XML file**  
+Route from starting to ending point is parsed out of input XML file. If file is not valid XML or route is corrupted, application will cause error.
+* **Component path rendering**  
+Components are rendered into chosen board.
+* **Resulting SVG/HTML is saved into output file**  
+Resulting file of user-specified type is saved into directory also specified by user.
+* **Output is shown (optional)**  
+User can specify if resulting board will be shown after rendering. If HTML was chosen, window of default web browser is opened. SVG is shown in default picture visualizer.
+* **End of application**  
+If no errors occurred, application will end.
 
-Workflow:
 
-2. Načítanie vybranej dosky
-3. Načítanie vstupného XML
-4. Parsovanie vstupného XML
-5. Vykreslenie šípky od vstupného pinu (element from uri) ku symbolickému zapojeniu komponent
-6. Vykreslenie cesty predstavujúcej symbolické zapojenie
-7. Vykreslenie šípky od symbolickému zapojeniu komponent ku výstupnému prvku - pin alebo ethernet(posledné to uri)
-8. Uloženie do výstupného súboru
-9. Vykreslenie v prípade gui/výpis potvrdenia úspešného behu v prípade terminálu
+
