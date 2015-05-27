@@ -1,7 +1,9 @@
 Prezentácia budeme robiť v Asciidoc-u, čo bude na slajdoch sa napíše do .txt súboru a potom si to len skompilujeme na .html súbor,podobný aké boli aj na prednáškach. Do repozitára som hodil aj html súbor, aby ste mi verili.
 
 Odkaz na prezentáciu vytvorenú v Asciidoc: http://www.methods.co.nz/asciidoc/slidy-example.html#(1)
+
 Odkaz na zdroj pre predošlú prezentáciu: http://www.methods.co.nz/asciidoc/slidy-example.txt
+
 Odkaz na príkazy do Asciidoc : http://powerman.name/doc/asciidoc
 
 
