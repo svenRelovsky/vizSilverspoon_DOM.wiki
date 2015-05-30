@@ -2,7 +2,7 @@
 ## Graphical user interface (GUI)
 Run application without argument. Tool will start in following simple GUI mode.
 
-![GUI MODE](http://www.imagehosting.cz/?v=vber045.png)
+[[images/gui-new.png]]
 
 ## Command-line interface (CLI)  
 * **-i=\<path\> (mandatory)**  
