@@ -10,6 +10,6 @@ Absolute or relative path to input XML file.
 * **-o=\<path\> (mandatory)**  
 Absolute or relative path to output directory.  
 * **-s (optional)**  
-Specifies type of output file. You can use either **svg** or **html**
+Option to open output file, just after render phase is completed.
 * **-d=\<desk_type\> (mandatory)**  
 Specifies board to be used. You can choose from: **beaglebone** (Beaglebone Black) or **raspberry** (Raspberry Pi B+) or **cubieboard** (CubieBoard 2)
