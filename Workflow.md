@@ -10,8 +10,8 @@ XML file chosen by user is loaded into memory. If selected file doesn't exist, i
 Route from starting to ending point is parsed out of input XML file. If file is not valid XML or route is corrupted, application will cause error.
 * **Component path rendering**  
 Components are rendered into chosen board.
-* **Resulting SVG/HTML is saved into output file**  
-Resulting file of user-specified type is saved into directory also specified by user.
+* **Resulting SVG is saved into output file**  
+Resulting file of svg type is saved into directory specified by user.
 * **Output is shown (optional)**  
 User can specify if resulting board will be shown after rendering. If HTML was chosen, window of default web browser is opened. SVG is shown in default picture visualizer.
 * **End of application**  
